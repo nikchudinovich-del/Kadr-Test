@@ -1,0 +1,7 @@
+engine/*.exe
+wheelhouse/
+Готовая сборка/
+dist/
+build/
+__pycache__/
+*.pyc
